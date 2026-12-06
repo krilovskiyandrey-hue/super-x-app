@@ -1,0 +1,6 @@
+{
+  "name": "Telegram",
+  "description": "Быстрый и безопасный мессенджер в стиле Telegram Web и Desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

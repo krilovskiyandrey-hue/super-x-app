@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --tg-bg-primary: #ffffff;
+    --tg-bg-secondary: #f2f7fc;
+    --tg-bg-hover: #e9f2fb;
+    --tg-border: #dce7f3;
+    --tg-accent: #007be5;
+    --tg-accent-hover: #0066c4;
+    --tg-accent-cyan: #00c8ff;
+    --tg-accent-soft: rgba(0, 123, 229, 0.12);
+    --tg-text-primary: #0f172a;
+    --tg-text-secondary: #5c6f84;
+    --tg-text-muted: #8b9cb0;
+    --tg-bubble-in: #ffffff;
+    --tg-bubble-out: #dff2ff;
+    --tg-check-read: #0088ff;
+    --tg-wallpaper-base: #dcecf9;
+    --tg-wallpaper-grad-1: #d2e7fa;
+    --tg-wallpaper-grad-2: #c5e1f7;
+    --tg-wallpaper-grad-3: #e8f3fd;
+    --tg-pattern-opacity: 0.12;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --tg-bg-primary: #1c1c1f;
+    --tg-bg-secondary: #131315;
+    --tg-bg-hover: #28292e;
+    --tg-border: #2c2d32;
+    --tg-accent: #3b93ec;
+    --tg-accent-hover: #52a4f5;
+    --tg-accent-cyan: #22d3ee;
+    --tg-accent-soft: rgba(59, 147, 236, 0.18);
+    --tg-text-primary: #f3f4f6;
+    --tg-text-secondary: #8e929b;
+    --tg-text-muted: #6c7079;
+    --tg-bubble-in: #212226;
+    --tg-bubble-out: #174978;
+    --tg-check-read: #4ca6ff;
+    --tg-wallpaper-base: #121214;
+    --tg-wallpaper-grad-1: #141518;
+    --tg-wallpaper-grad-2: #101114;
+    --tg-wallpaper-grad-3: #16171a;
+    --tg-pattern-opacity: 0.055;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--tg-bg-secondary);
+    color: var(--tg-text-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.tg-wallpaper {
+  background-color: var(--tg-wallpaper-base);
+  background-image:
+    radial-gradient(at 18% 22%, var(--tg-wallpaper-grad-3) 0px, transparent 58%),
+    radial-gradient(at 82% 18%, var(--tg-wallpaper-grad-1) 0px, transparent 54%),
+    radial-gradient(at 70% 84%, var(--tg-wallpaper-grad-2) 0px, transparent 58%);
+  position: relative;
+}
+
+.tg-wallpaper-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%231e5fa8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 24l10-4-3 10-7-6z'/%3E%3Ccircle cx='62' cy='20' r='5'/%3E%3Cpath d='M92 18c4 0 7 3 7 7s-7 10-7 10-7-6-7-10 3-7 7-7z'/%3E%3Cpath d='M22 68c0-5 4-9 9-9s9 4 9 9-4 9-9 9h-9v-9z'/%3E%3Cpath d='M64 58l4 8 9 1-6 6 1 9-8-4-8 4 1-9-6-6 9-1 4-8z'/%3E%3Crect x='90' y='62' width='14' height='11' rx='3'/%3E%3Cpath d='M24 98l6 6 10-10'/%3E%3Cpath d='M62 96a6 6 0 1 0 10 4'/%3E%3Cpath d='M94 94l12 6-12 6v-12z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 160px 160px;
+  opacity: var(--tg-pattern-opacity);
+  pointer-events: none;
+}
+
+.dark .tg-wallpaper-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2338bdf8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 24l10-4-3 10-7-6z'/%3E%3Ccircle cx='62' cy='20' r='5'/%3E%3Cpath d='M92 18c4 0 7 3 7 7s-7 10-7 10-7-6-7-10 3-7 7-7z'/%3E%3Cpath d='M22 68c0-5 4-9 9-9s9 4 9 9-4 9-9 9h-9v-9z'/%3E%3Cpath d='M64 58l4 8 9 1-6 6 1 9-8-4-8 4 1-9-6-6 9-1 4-8z'/%3E%3Crect x='90' y='62' width='14' height='11' rx='3'/%3E%3Cpath d='M24 98l6 6 10-10'/%3E%3Cpath d='M62 96a6 6 0 1 0 10 4'/%3E%3Cpath d='M94 94l12 6-12 6v-12z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.tg-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.tg-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tg-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(112, 117, 121, 0.28);
+  border-radius: 9999px;
+}
+
+.tg-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(112, 117, 121, 0.45);
+}
+
+.dark .tg-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(127, 145, 164, 0.25);
+}
+
+.dark .tg-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(127, 145, 164, 0.42);
+}
